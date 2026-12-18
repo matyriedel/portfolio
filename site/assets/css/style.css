@@ -112,7 +112,7 @@ h1, h2, h3 { line-height: 1.2; margin: 0; }
 .facts span { display: block; font: 500 12px var(--mono); color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
 .hero-photo { margin: 0; text-align: center; }
 .hero-photo img {
-  width: 240px; height: 240px; object-fit: cover; border-radius: 24px;
+  width: 240px; height: 320px; object-fit: cover; object-position: center top; border-radius: 24px;
   border: 1px solid var(--line); box-shadow: var(--shadow);
 }
 .hero-photo figcaption { margin-top: 12px; font: 12px var(--mono); color: var(--muted); }
@@ -186,7 +186,7 @@ h1, h2, h3 { line-height: 1.2; margin: 0; }
   .theme { margin-left: auto; }
   .hero { grid-template-columns: minmax(0, 1fr); padding: 48px 0 40px; gap: 32px; }
   .hero-photo { order: -1; text-align: left; }
-  .hero-photo img { width: 120px; height: 120px; border-radius: 18px; }
+  .hero-photo img { width: 120px; height: 160px; border-radius: 18px; }
   .hero-photo figcaption { display: none; }
   .timeline > li { grid-template-columns: 1fr; gap: 6px; }
   .two { grid-template-columns: 1fr; }
